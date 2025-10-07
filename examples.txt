@@ -1,0 +1,15 @@
+
+Output of running `python test.py` (example analyses produced by the analyzer):
+
+cats       -> cat +N +PL
+dogs       -> dog +N +PL
+parties    -> party +N +PL
+running    -> run +V +GER
+walked     -> walk +V +PAST
+stopped    -> stop +V +PAST
+went       -> go +V +PAST
+children   -> child +N +PL
+plays      -> play +V +3SG
+was        -> be +V +PAST
+hollering  -> holler +V +GER
+
